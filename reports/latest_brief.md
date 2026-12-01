@@ -1,4 +1,4 @@
-# Contrarian Market Brief — 2026-12-01 09:49 UTC
+# Contrarian Market Brief — 2026-12-01 12:22 UTC
 
 ## Macro Sentiment
 - Fear & Greed Index: **12** (Extreme Fear)
@@ -10,10 +10,10 @@ _Data source this run: OKX (Binance blocked from this server)_
 
 | Symbol | Mark Price | 1h Price Δ | 4h Price Δ | 24h Price Δ | 1h OI Δ | 4h OI Δ | Funding (8h / APR) | Retail L/S (Crowding) | Whale L/S |
 |--------|-----------|------------|------------|-------------|---------|---------|---------------------|-----------------------|-----------|
-| BTCUSDC | $61,206.90 | +0.54% | +1.30% | +3.32% | -0.46% | +1.46% | +0.0066% / +7.19% | 2.2700 (Shorts Crowded / Bounce Setup) | 0.9358 |
-| BTCUSDT | $61,207.60 | +0.53% | +1.29% | +3.31% | -0.33% | +1.60% | +0.0066% / +7.19% | 2.2600 (Shorts Crowded / Bounce Setup) | 0.9358 |
-| ETHUSDC | $1,711.17 | +0.52% | +0.83% | +3.81% | -0.63% | +0.96% | +0.0048% / +5.31% | 2.4600 (Shorts Crowded / Bounce Setup) | 0.8972 |
-| ETHUSDT | $1,711.23 | +0.52% | +0.83% | +3.81% | -0.63% | +0.96% | +0.0048% / +5.31% | 2.4600 (Shorts Crowded / Bounce Setup) | 0.8973 |
+| BTCUSDC | $61,268.10 | +0.11% | +0.63% | +2.84% | +0.08% | +1.15% | +0.0079% / +8.62% | 2.1100 (Shorts Crowded / Bounce Setup) | 0.9440 |
+| BTCUSDT | $61,267.90 | +0.11% | +0.63% | +2.84% | +0.08% | +1.15% | +0.0079% / +8.62% | 2.1100 (Shorts Crowded / Bounce Setup) | 0.9440 |
+| ETHUSDC | $1,711.99 | +0.19% | +0.56% | +3.19% | +0.04% | +0.23% | +0.0069% / +7.53% | 2.3600 (Shorts Crowded / Bounce Setup) | 0.9029 |
+| ETHUSDT | $1,711.82 | +0.19% | +0.56% | +3.19% | +0.04% | +0.23% | +0.0069% / +7.53% | 2.3600 (Shorts Crowded / Bounce Setup) | 0.9029 |
 
 ## Alerts Fired: 0
 
