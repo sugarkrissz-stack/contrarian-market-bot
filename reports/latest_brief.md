@@ -1,4 +1,4 @@
-# Contrarian Market Brief — 2026-12-01 06:28 UTC
+# Contrarian Market Brief — 2026-12-01 09:49 UTC
 
 ## Macro Sentiment
 - Fear & Greed Index: **12** (Extreme Fear)
@@ -10,19 +10,11 @@ _Data source this run: OKX (Binance blocked from this server)_
 
 | Symbol | Mark Price | 1h Price Δ | 4h Price Δ | 24h Price Δ | 1h OI Δ | 4h OI Δ | Funding (8h / APR) | Retail L/S (Crowding) | Whale L/S |
 |--------|-----------|------------|------------|-------------|---------|---------|---------------------|-----------------------|-----------|
-| BTCUSDC | $60,338.90 | -0.14% | +0.23% | +0.48% | +0.40% | +0.65% | +0.0062% / +6.76% | 2.4400 (Shorts Crowded / Bounce Setup) | 0.9247 |
-| BTCUSDT | $60,339.20 | -0.14% | +0.23% | +0.48% | +0.40% | +0.65% | +0.0062% / +6.76% | 2.4400 (Shorts Crowded / Bounce Setup) | 0.9246 |
-| ETHUSDC | $1,694.97 | -0.12% | +0.36% | +1.33% | +0.02% | +5.40% | +0.0015% / +1.64% | 2.4900 (Shorts Crowded / Bounce Setup) | 0.8940 |
-| ETHUSDT | $1,694.98 | -0.12% | +0.36% | +1.33% | +0.02% | +5.40% | +0.0015% / +1.64% | 2.4900 (Shorts Crowded / Bounce Setup) | 0.8940 |
+| BTCUSDC | $61,206.90 | +0.54% | +1.30% | +3.32% | -0.46% | +1.46% | +0.0066% / +7.19% | 2.2700 (Shorts Crowded / Bounce Setup) | 0.9358 |
+| BTCUSDT | $61,207.60 | +0.53% | +1.29% | +3.31% | -0.33% | +1.60% | +0.0066% / +7.19% | 2.2600 (Shorts Crowded / Bounce Setup) | 0.9358 |
+| ETHUSDC | $1,711.17 | +0.52% | +0.83% | +3.81% | -0.63% | +0.96% | +0.0048% / +5.31% | 2.4600 (Shorts Crowded / Bounce Setup) | 0.8972 |
+| ETHUSDT | $1,711.23 | +0.52% | +0.83% | +3.81% | -0.63% | +0.96% | +0.0048% / +5.31% | 2.4600 (Shorts Crowded / Bounce Setup) | 0.8973 |
 
-## Alerts Fired: 1
+## Alerts Fired: 0
 
-### ⚡ [P1 - BTC] [CONTRARIAN] LONG (Score: 70/100)
-- **Trigger Type:** CONTRARIAN
-- **Exact Reason:** Contrarian LONG — 2/3 conditions met: B_retail_ls_low(2.4400 vs 2.8600 median, -0.42<=-0.30, Shorts Crowded / Bounce Setup), C_macro_extreme_fear(fg=12<20)
-- **Price Moves:** 1h Δ: -0.14% | 4h Δ: +0.23% | 24h Δ: +0.48%
-- **Open Interest Δ:** 1h Δ: +0.40% | 4h Δ: +1.29%
-- **Funding Rate:** +0.0062% (+6.76% APR)
-- **Retail L/S:** 2.4400 (Shorts Crowded / Bounce Setup)
-- **Fear & Greed:** 12 (Extreme Fear)
-
+_No contrarian alerts fired this cycle._
