@@ -1,4 +1,4 @@
-# Contrarian Market Brief — 2026-12-03 12:27 UTC
+# Contrarian Market Brief — 2026-12-03 15:38 UTC
 
 ## Macro Sentiment
 - Fear & Greed Index: **13** (Extreme Fear)
@@ -10,10 +10,10 @@ _Data source this run: OKX (Binance blocked from this server)_
 
 | Symbol | Mark Price | 1h Price Δ | 4h Price Δ | 24h Price Δ | 1h OI Δ | 4h OI Δ | Funding (8h / APR) | Retail L/S (Crowding) | Whale L/S |
 |--------|-----------|------------|------------|-------------|---------|---------|---------------------|-----------------------|-----------|
-| BTCUSDC | $52,012.90 | -1.08% | -7.07% | -13.46% | -1.56% | -2.80% | -0.0009% / -0.98% | 3.4100 (Longs Crowded / Squeeze Risk) | 0.8767 |
-| BTCUSDT | $51,958.70 | -1.08% | -7.07% | -13.46% | -1.56% | -2.80% | -0.0009% / -0.98% | 3.3400 (Longs Crowded / Squeeze Risk) | 0.8767 |
-| ETHUSDC | $1,510.19 | -0.73% | -3.75% | -10.28% | -2.73% | -3.57% | -0.0005% / -0.54% | 4.1800 (Longs Crowded / Squeeze Risk) | 0.8306 |
-| ETHUSDT | $1,510.24 | -0.75% | -3.77% | -10.30% | -2.73% | -3.57% | -0.0005% / -0.54% | 4.2200 (Longs Crowded / Squeeze Risk) | 0.8306 |
+| BTCUSDC | $53,980.90 | +2.18% | +2.75% | -9.61% | -0.37% | +0.93% | +0.0012% / +1.36% | 4.0400 (Longs Crowded / Squeeze Risk) | 0.8764 |
+| BTCUSDT | $53,972.20 | +2.17% | +2.73% | -9.63% | -0.67% | +0.63% | +0.0012% / +1.36% | 4.0100 (Longs Crowded / Squeeze Risk) | 0.8764 |
+| ETHUSDC | $1,597.05 | +1.72% | +4.93% | -4.25% | -0.29% | -3.28% | -0.0038% / -4.13% | 3.7700 | 0.8550 |
+| ETHUSDT | $1,596.72 | +1.70% | +4.91% | -4.27% | -0.29% | -3.28% | -0.0038% / -4.13% | 3.8000 | 0.8550 |
 
 ## Alerts Fired: 0
 
@@ -21,5 +21,5 @@ _No contrarian alerts fired this cycle._
 
 ## Market Shock Context (informational, not an alert)
 
-- **[P1 - BTC] SHOCK DUMP** (score 90) — 4h price move -7.07% (|Δ| >= 4.5%); 24h price move -13.46% (|Δ| >= 5.0%)
-- **[P2 - ETH] PANIC CAPITULATION** (score 100) — 24h price move -10.28% (|Δ| >= 5.0%); Panic capitulation: Fear & Greed 13 < 15, 24h drop -10.28%, OI contracts -3.57%
+- **[P1 - BTC] SHOCK DUMP** (score 90) — 24h price move -9.61% (|Δ| >= 5.0%)
+- **[P2 - ETH] SHOCK PUMP** (score 80) — 4h price move +4.93% (|Δ| >= 4.5%)
