@@ -1,4 +1,4 @@
-# Contrarian Market Brief — 2026-12-03 20:02 UTC
+# Contrarian Market Brief — 2026-12-03 22:00 UTC
 
 ## Macro Sentiment
 - Fear & Greed Index: **13** (Extreme Fear)
@@ -10,10 +10,10 @@ _Data source this run: OKX (Binance blocked from this server)_
 
 | Symbol | Mark Price | 1h Price Δ | 4h Price Δ | 24h Price Δ | 1h OI Δ | 4h OI Δ | Funding (8h / APR) | Retail L/S (Crowding) | Whale L/S |
 |--------|-----------|------------|------------|-------------|---------|---------|---------------------|-----------------------|-----------|
-| BTCUSDC | $51,387.20 | +0.11% | -4.89% | -13.80% | -0.00% | +0.29% | +0.0100% / +10.95% | 3.8900 (Longs Crowded / Squeeze Risk) | 0.8767 |
-| BTCUSDT | $51,416.20 | +0.11% | -4.89% | -13.80% | -0.00% | +0.29% | +0.0100% / +10.95% | 3.8900 (Longs Crowded / Squeeze Risk) | 0.8762 |
-| ETHUSDC | $1,571.73 | +0.11% | -2.61% | -6.10% | +0.00% | -3.64% | -0.0000% / -0.01% | 3.2700 (Shorts Crowded / Bounce Setup) | 0.8701 |
-| ETHUSDT | $1,571.24 | +0.11% | -2.61% | -6.10% | +0.00% | -3.64% | -0.0000% / -0.01% | 3.2700 (Shorts Crowded / Bounce Setup) | 0.8701 |
+| BTCUSDC | $53,743.40 | +0.09% | +3.74% | -9.13% | -1.42% | -1.88% | +0.0100% / +10.95% | 3.9800 (Longs Crowded / Squeeze Risk) | 0.8808 |
+| BTCUSDT | $53,736.90 | +0.09% | +3.74% | -9.13% | -1.42% | -1.88% | +0.0100% / +10.95% | 3.9800 (Longs Crowded / Squeeze Risk) | 0.8807 |
+| ETHUSDC | $1,639.07 | +0.18% | +3.93% | -1.06% | -4.18% | -10.23% | +0.0061% / +6.70% | 3.7100 | 0.8612 |
+| ETHUSDT | $1,639.55 | +0.18% | +3.93% | -1.06% | -4.18% | -10.23% | +0.0061% / +6.70% | 3.7100 | 0.8612 |
 
 ## Alerts Fired: 0
 
@@ -21,5 +21,5 @@ _No contrarian alerts fired this cycle._
 
 ## Market Shock Context (informational, not an alert)
 
-- **[P1 - BTC] SHOCK DUMP** (score 90) — 4h price move -4.89% (|Δ| >= 4.5%); 24h price move -13.80% (|Δ| >= 5.0%)
-- **[P2 - ETH] PANIC CAPITULATION** (score 90) — 24h price move -6.10% (|Δ| >= 5.0%); Panic capitulation: Fear & Greed 13 < 15, 24h drop -6.10%, OI contracts -3.64%
+- **[P1 - BTC] SHOCK DUMP** (score 90) — 24h price move -9.13% (|Δ| >= 5.0%)
+- **[P2 - ETH] LIQUIDATION FLUSH** (score 90) — Open Interest (contracts) dropped -10.23% — liquidation flush, shorts squeezed
