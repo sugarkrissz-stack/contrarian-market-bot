@@ -1,4 +1,4 @@
-# Contrarian Market Brief — 2026-12-03 16:43 UTC
+# Contrarian Market Brief — 2026-12-03 18:05 UTC
 
 ## Macro Sentiment
 - Fear & Greed Index: **13** (Extreme Fear)
@@ -10,24 +10,15 @@ _Data source this run: OKX (Binance blocked from this server)_
 
 | Symbol | Mark Price | 1h Price Δ | 4h Price Δ | 24h Price Δ | 1h OI Δ | 4h OI Δ | Funding (8h / APR) | Retail L/S (Crowding) | Whale L/S |
 |--------|-----------|------------|------------|-------------|---------|---------|---------------------|-----------------------|-----------|
-| BTCUSDC | $54,486.70 | -0.29% | +5.98% | -8.78% | +0.02% | -0.15% | +0.0006% / +0.62% | 3.8200 (Longs Crowded / Squeeze Risk) | 0.8835 |
-| BTCUSDT | $54,480.60 | -0.29% | +5.98% | -8.78% | +0.02% | -0.15% | +0.0006% / +0.62% | 3.8200 (Longs Crowded / Squeeze Risk) | 0.8835 |
-| ETHUSDC | $1,620.13 | +0.62% | +7.34% | -3.11% | +1.78% | -0.36% | -0.0047% / -5.14% | 3.5300 | 0.8663 |
-| ETHUSDT | $1,620.07 | +0.58% | +7.31% | -3.14% | +1.78% | -0.36% | -0.0047% / -5.14% | 3.5600 | 0.8663 |
+| BTCUSDC | $52,659.80 | -0.39% | -0.37% | -11.44% | +0.38% | -1.39% | +0.0056% / +6.11% | 3.4900 (Longs Crowded / Squeeze Risk) | 0.8892 |
+| BTCUSDT | $52,627.00 | -0.41% | -0.39% | -11.46% | +0.38% | -1.39% | +0.0056% / +6.11% | 3.4900 (Longs Crowded / Squeeze Risk) | 0.8892 |
+| ETHUSDC | $1,593.96 | -0.19% | +1.61% | -4.19% | +0.02% | +0.69% | -0.0042% / -4.62% | 3.0700 (Shorts Crowded / Bounce Setup) | 0.8787 |
+| ETHUSDT | $1,593.63 | -0.19% | +1.61% | -4.19% | +0.02% | +0.69% | -0.0042% / -4.62% | 3.0700 (Shorts Crowded / Bounce Setup) | 0.8787 |
 
-## Alerts Fired: 1
+## Alerts Fired: 0
 
-### ⚡ [P1 - BTC] [CONTRARIAN] SHORT (Score: 65/100)
-- **Trigger Type:** CONTRARIAN
-- **Exact Reason:** Contrarian SHORT — 2/3 conditions met: A_oi_expansion(4.31%>=4.00%), B_retail_chasing(3.8200 vs 2.9900 median, +0.83>=+0.30, Longs Crowded / Squeeze Risk) | Shock context: SHOCK PUMP — 4h price move +5.98% (|Δ| >= 4.5%); 24h price move -8.78% (|Δ| >= 5.0%)
-- **Price Moves:** 1h Δ: -0.29% | 4h Δ: +5.98% | 24h Δ: -8.78%
-- **Open Interest Δ:** 1h Δ: +0.02% | 4h Δ: +4.31%
-- **Funding Rate:** +0.0006% (+0.62% APR)
-- **Retail L/S:** 3.8200 (Longs Crowded / Squeeze Risk)
-- **Fear & Greed:** 13 (Extreme Fear)
-
+_No contrarian alerts fired this cycle._
 
 ## Market Shock Context (informational, not an alert)
 
-- **[P1 - BTC] SHOCK PUMP** (score 90) — 4h price move +5.98% (|Δ| >= 4.5%); 24h price move -8.78% (|Δ| >= 5.0%)
-- **[P2 - ETH] SHOCK PUMP** (score 80) — 4h price move +7.34% (|Δ| >= 4.5%)
+- **[P1 - BTC] SHOCK DUMP** (score 90) — 24h price move -11.44% (|Δ| >= 5.0%)
