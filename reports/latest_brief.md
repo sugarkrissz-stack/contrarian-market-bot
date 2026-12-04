@@ -1,8 +1,8 @@
-# Contrarian Market Brief — 2026-12-03 23:54 UTC
+# Contrarian Market Brief — 2026-12-04 02:24 UTC
 
 ## Macro Sentiment
-- Fear & Greed Index: **13** (Extreme Fear)
-- Previous: **12** (Extreme Fear)
+- Fear & Greed Index: **6** (Extreme Fear)
+- Previous: **13** (Extreme Fear)
 
 ## Perpetual Futures & Shock Metrics
 
@@ -10,10 +10,10 @@ _Data source this run: OKX (Binance blocked from this server)_
 
 | Symbol | Mark Price | 1h Price Δ | 4h Price Δ | 24h Price Δ | 1h OI Δ | 4h OI Δ | Funding (8h / APR) | Retail L/S (Crowding) | Whale L/S |
 |--------|-----------|------------|------------|-------------|---------|---------|---------------------|-----------------------|-----------|
-| BTCUSDC | $53,135.40 | -1.06% | +3.48% | -9.82% | +0.25% | -2.38% | +0.0064% / +7.00% | 3.8200 (Longs Crowded / Squeeze Risk) | 0.8827 |
-| BTCUSDT | $53,126.60 | -1.06% | +3.48% | -9.82% | +0.25% | -2.38% | +0.0064% / +7.00% | 3.8200 (Longs Crowded / Squeeze Risk) | 0.8825 |
-| ETHUSDC | $1,618.50 | -0.86% | +3.13% | -1.68% | +0.94% | -6.67% | +0.0081% / +8.85% | 3.4300 | 0.8667 |
-| ETHUSDT | $1,618.48 | -0.86% | +3.13% | -1.68% | +0.94% | -6.67% | +0.0081% / +8.85% | 3.4300 | 0.8667 |
+| BTCUSDC | $52,199.20 | -0.64% | -2.81% | -11.99% | -0.20% | -0.45% | +0.0083% / +9.04% | 3.8300 (Longs Crowded / Squeeze Risk) | 0.8786 |
+| BTCUSDT | $52,206.80 | -0.64% | -2.81% | -11.99% | -0.19% | -0.44% | +0.0083% / +9.04% | 3.8300 (Longs Crowded / Squeeze Risk) | 0.8786 |
+| ETHUSDC | $1,601.32 | +0.03% | -1.92% | -3.49% | +0.68% | +2.40% | +0.0100% / +10.95% | 3.3600 | 0.8679 |
+| ETHUSDT | $1,601.16 | +0.03% | -1.92% | -3.49% | +0.68% | +2.40% | +0.0100% / +10.95% | 3.3600 | 0.8679 |
 
 ## Alerts Fired: 0
 
@@ -21,5 +21,4 @@ _No contrarian alerts fired this cycle._
 
 ## Market Shock Context (informational, not an alert)
 
-- **[P1 - BTC] SHOCK DUMP** (score 90) — 24h price move -9.82% (|Δ| >= 5.0%)
-- **[P2 - ETH] LIQUIDATION FLUSH** (score 80) — Open Interest (contracts) dropped -6.67% — liquidation flush, longs flushed
+- **[P1 - BTC] SHOCK DUMP** (score 90) — 24h price move -11.99% (|Δ| >= 5.0%)
