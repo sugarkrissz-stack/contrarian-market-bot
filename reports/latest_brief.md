@@ -1,4 +1,4 @@
-# Contrarian Market Brief — 2026-12-05 13:11 UTC
+# Contrarian Market Brief — 2026-12-05 14:17 UTC
 
 ## Macro Sentiment
 - Fear & Greed Index: **9** (Extreme Fear)
@@ -10,16 +10,24 @@ _Data source this run: OKX (Binance blocked from this server)_
 
 | Symbol | Mark Price | 1h Price Δ | 4h Price Δ | 24h Price Δ | 1h OI Δ | 4h OI Δ | Funding (8h / APR) | Retail L/S (Crowding) | Whale L/S |
 |--------|-----------|------------|------------|-------------|---------|---------|---------------------|-----------------------|-----------|
-| BTCUSDC | $41,239.70 | -0.12% | -6.93% | -20.44% | +0.50% | -1.05% | +0.0010% / +1.05% | 2.5600 (Shorts Crowded / Bounce Setup) | 0.8975 |
-| BTCUSDT | $41,259.40 | -0.11% | -6.92% | -20.43% | +0.36% | -1.18% | +0.0010% / +1.05% | 2.5400 (Shorts Crowded / Bounce Setup) | 0.8973 |
-| ETHUSDC | $1,262.15 | -1.44% | -9.19% | -20.04% | +2.04% | -3.15% | +0.0000% / +0.03% | 3.9500 | 0.8615 |
-| ETHUSDT | $1,262.38 | -1.41% | -9.16% | -20.01% | +2.25% | -2.96% | +0.0000% / +0.03% | 3.9600 | 0.8615 |
+| BTCUSDC | $43,253.80 | +2.60% | -1.71% | -15.79% | -1.92% | +1.71% | +0.0017% / +1.87% | 2.5200 (Shorts Crowded / Bounce Setup) | 0.8981 |
+| BTCUSDT | $43,279.00 | +2.60% | -1.71% | -15.79% | -1.80% | +1.83% | +0.0017% / +1.87% | 2.6400 (Shorts Crowded / Bounce Setup) | 0.8982 |
+| ETHUSDC | $1,323.61 | +2.26% | -5.38% | -15.48% | -1.72% | -2.08% | +0.0001% / +0.14% | 4.2100 (Longs Crowded / Squeeze Risk) | 0.8488 |
+| ETHUSDT | $1,323.92 | +2.25% | -5.39% | -15.49% | -1.72% | -2.08% | +0.0001% / +0.14% | 4.2200 (Longs Crowded / Squeeze Risk) | 0.8488 |
 
-## Alerts Fired: 0
+## Alerts Fired: 1
 
-_No contrarian alerts fired this cycle._
+### ⚡ [P1 - BTC] [CONTRARIAN] LONG (Score: 100/100)
+- **Trigger Type:** CONTRARIAN
+- **Exact Reason:** Contrarian LONG — 3/3 conditions met: A_oi_flush(-3.36%<=-3.00%), B_retail_ls_low(2.5200 vs 3.1200 median, -0.60<=-0.30, Shorts Crowded / Bounce Setup), C_macro_extreme_fear(fg=9<20) | Shock context: SHOCK DUMP — 24h price move -15.79% (|Δ| >= 5.0%)
+- **Price Moves:** 1h Δ: +2.60% | 4h Δ: -1.71% | 24h Δ: -15.79%
+- **Open Interest Δ:** 1h Δ: -1.92% | 4h Δ: -3.36%
+- **Funding Rate:** +0.0017% (+1.87% APR)
+- **Retail L/S:** 2.5200 (Shorts Crowded / Bounce Setup)
+- **Fear & Greed:** 9 (Extreme Fear)
+
 
 ## Market Shock Context (informational, not an alert)
 
-- **[P1 - BTC] SHOCK DUMP** (score 90) — 4h price move -6.93% (|Δ| >= 4.5%); 24h price move -20.44% (|Δ| >= 5.0%)
-- **[P2 - ETH] PANIC CAPITULATION** (score 100) — 4h price move -9.19% (|Δ| >= 4.5%); 24h price move -20.04% (|Δ| >= 5.0%); Panic capitulation: Fear & Greed 9 < 15, 24h drop -20.04%, OI contracts -3.15%
+- **[P1 - BTC] SHOCK DUMP** (score 90) — 24h price move -15.79% (|Δ| >= 5.0%)
+- **[P2 - ETH] SHOCK DUMP** (score 90) — 4h price move -5.38% (|Δ| >= 4.5%); 24h price move -15.48% (|Δ| >= 5.0%)
