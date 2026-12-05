@@ -1,4 +1,4 @@
-# Contrarian Market Brief — 2026-12-05 01:33 UTC
+# Contrarian Market Brief — 2026-12-05 03:07 UTC
 
 ## Macro Sentiment
 - Fear & Greed Index: **9** (Extreme Fear)
@@ -10,10 +10,10 @@ _Data source this run: OKX (Binance blocked from this server)_
 
 | Symbol | Mark Price | 1h Price Δ | 4h Price Δ | 24h Price Δ | 1h OI Δ | 4h OI Δ | Funding (8h / APR) | Retail L/S (Crowding) | Whale L/S |
 |--------|-----------|------------|------------|-------------|---------|---------|---------------------|-----------------------|-----------|
-| BTCUSDC | $43,952.40 | +0.02% | -8.46% | -16.26% | -0.10% | -12.47% | -0.0013% / -1.38% | 2.6300 (Shorts Crowded / Bounce Setup) | 0.9021 |
-| BTCUSDT | $43,953.60 | -0.04% | -8.51% | -16.31% | -0.10% | -12.47% | -0.0013% / -1.38% | 2.6300 (Shorts Crowded / Bounce Setup) | 0.9023 |
-| ETHUSDC | $1,373.41 | -1.46% | -8.56% | -14.18% | +0.19% | -6.77% | +0.0059% / +6.48% | 4.1700 (Longs Crowded / Squeeze Risk) | 0.8622 |
-| ETHUSDT | $1,374.43 | -1.47% | -8.57% | -14.19% | +0.19% | -6.77% | +0.0059% / +6.48% | 4.1600 (Longs Crowded / Squeeze Risk) | 0.8602 |
+| BTCUSDC | $43,743.30 | -0.61% | -3.80% | -15.94% | +0.37% | -0.44% | +0.0063% / +6.94% | 2.6700 (Shorts Crowded / Bounce Setup) | 0.8963 |
+| BTCUSDT | $43,760.10 | -0.59% | -3.79% | -15.93% | +0.17% | -0.65% | +0.0063% / +6.94% | 2.7000 (Shorts Crowded / Bounce Setup) | 0.8963 |
+| ETHUSDC | $1,380.08 | -0.53% | -2.42% | -13.17% | -0.08% | +1.72% | +0.0100% / +10.95% | 4.1800 (Longs Crowded / Squeeze Risk) | 0.8590 |
+| ETHUSDT | $1,379.77 | -0.54% | -2.42% | -13.17% | -0.03% | +1.77% | +0.0100% / +10.95% | 4.2000 (Longs Crowded / Squeeze Risk) | 0.8590 |
 
 ## Alerts Fired: 0
 
@@ -21,5 +21,5 @@ _No contrarian alerts fired this cycle._
 
 ## Market Shock Context (informational, not an alert)
 
-- **[P1 - BTC] PANIC CAPITULATION** (score 100) — 4h price move -8.46% (|Δ| >= 4.5%); 24h price move -16.26% (|Δ| >= 5.0%); Open Interest (contracts) dropped -12.47% — liquidation flush, longs flushed; Panic capitulation: Fear & Greed 9 < 15, 24h drop -16.26%, OI contracts -12.47%
-- **[P2 - ETH] PANIC CAPITULATION** (score 100) — 4h price move -8.56% (|Δ| >= 4.5%); 24h price move -14.18% (|Δ| >= 5.0%); Open Interest (contracts) dropped -6.77% — liquidation flush, longs flushed; Panic capitulation: Fear & Greed 9 < 15, 24h drop -14.18%, OI contracts -6.77%
+- **[P1 - BTC] SHOCK DUMP** (score 90) — 24h price move -15.94% (|Δ| >= 5.0%)
+- **[P2 - ETH] SHOCK DUMP** (score 90) — 24h price move -13.17% (|Δ| >= 5.0%)
