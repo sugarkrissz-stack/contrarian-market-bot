@@ -1,4 +1,4 @@
-# Contrarian Market Brief — 2026-12-05 15:55 UTC
+# Contrarian Market Brief — 2026-12-05 16:57 UTC
 
 ## Macro Sentiment
 - Fear & Greed Index: **9** (Extreme Fear)
@@ -10,10 +10,10 @@ _Data source this run: OKX (Binance blocked from this server)_
 
 | Symbol | Mark Price | 1h Price Δ | 4h Price Δ | 24h Price Δ | 1h OI Δ | 4h OI Δ | Funding (8h / APR) | Retail L/S (Crowding) | Whale L/S |
 |--------|-----------|------------|------------|-------------|---------|---------|---------------------|-----------------------|-----------|
-| BTCUSDC | $42,106.90 | -1.68% | -2.85% | -17.44% | -0.68% | +0.78% | +0.0031% / +3.39% | 2.4100 (Shorts Crowded / Bounce Setup) | 0.9016 |
-| BTCUSDT | $42,132.80 | -1.61% | -2.78% | -17.38% | -0.82% | +0.65% | +0.0031% / +3.39% | 2.4200 (Shorts Crowded / Bounce Setup) | 0.9016 |
-| ETHUSDC | $1,284.33 | -1.83% | -6.68% | -17.37% | +0.32% | -2.89% | -0.0032% / -3.46% | 3.9600 | 0.8539 |
-| ETHUSDT | $1,285.96 | -1.83% | -6.67% | -17.37% | +0.32% | -2.89% | -0.0032% / -3.46% | 3.9300 | 0.8539 |
+| BTCUSDC | $42,902.40 | +1.60% | +3.91% | -15.29% | -0.62% | -0.15% | +0.0038% / +4.16% | 2.4700 (Shorts Crowded / Bounce Setup) | 0.9006 |
+| BTCUSDT | $42,903.60 | +1.60% | +3.91% | -15.29% | -0.62% | -0.15% | +0.0038% / +4.16% | 2.4800 (Shorts Crowded / Bounce Setup) | 0.9006 |
+| ETHUSDC | $1,300.32 | +1.07% | +1.55% | -16.33% | -0.29% | -0.64% | -0.0031% / -3.42% | 3.9900 | 0.8495 |
+| ETHUSDT | $1,301.37 | +1.07% | +1.55% | -16.34% | -0.29% | -0.64% | -0.0031% / -3.42% | 3.9800 | 0.8495 |
 
 ## Alerts Fired: 0
 
@@ -21,5 +21,5 @@ _No contrarian alerts fired this cycle._
 
 ## Market Shock Context (informational, not an alert)
 
-- **[P1 - BTC] SHOCK DUMP** (score 90) — 24h price move -17.44% (|Δ| >= 5.0%)
-- **[P2 - ETH] SHOCK DUMP** (score 90) — 4h price move -6.68% (|Δ| >= 4.5%); 24h price move -17.37% (|Δ| >= 5.0%)
+- **[P1 - BTC] SHOCK DUMP** (score 90) — 24h price move -15.29% (|Δ| >= 5.0%)
+- **[P2 - ETH] SHOCK DUMP** (score 90) — 24h price move -16.33% (|Δ| >= 5.0%)
