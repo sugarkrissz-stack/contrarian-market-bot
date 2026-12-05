@@ -1,4 +1,4 @@
-# Contrarian Market Brief — 2026-12-05 16:57 UTC
+# Contrarian Market Brief — 2026-12-05 17:54 UTC
 
 ## Macro Sentiment
 - Fear & Greed Index: **9** (Extreme Fear)
@@ -10,10 +10,10 @@ _Data source this run: OKX (Binance blocked from this server)_
 
 | Symbol | Mark Price | 1h Price Δ | 4h Price Δ | 24h Price Δ | 1h OI Δ | 4h OI Δ | Funding (8h / APR) | Retail L/S (Crowding) | Whale L/S |
 |--------|-----------|------------|------------|-------------|---------|---------|---------------------|-----------------------|-----------|
-| BTCUSDC | $42,902.40 | +1.60% | +3.91% | -15.29% | -0.62% | -0.15% | +0.0038% / +4.16% | 2.4700 (Shorts Crowded / Bounce Setup) | 0.9006 |
-| BTCUSDT | $42,903.60 | +1.60% | +3.91% | -15.29% | -0.62% | -0.15% | +0.0038% / +4.16% | 2.4800 (Shorts Crowded / Bounce Setup) | 0.9006 |
-| ETHUSDC | $1,300.32 | +1.07% | +1.55% | -16.33% | -0.29% | -0.64% | -0.0031% / -3.42% | 3.9900 | 0.8495 |
-| ETHUSDT | $1,301.37 | +1.07% | +1.55% | -16.34% | -0.29% | -0.64% | -0.0031% / -3.42% | 3.9800 | 0.8495 |
+| BTCUSDC | $44,462.90 | +2.68% | +5.35% | -11.29% | -1.76% | -3.24% | +0.0033% / +3.65% | 2.6000 (Shorts Crowded / Bounce Setup) | 0.9050 |
+| BTCUSDT | $44,494.50 | +2.64% | +5.31% | -11.33% | -2.19% | -3.67% | +0.0033% / +3.65% | 2.5800 (Shorts Crowded / Bounce Setup) | 0.9050 |
+| ETHUSDC | $1,358.93 | +3.44% | +4.96% | -12.46% | -1.40% | -4.92% | -0.0015% / -1.60% | 3.9100 | 0.8621 |
+| ETHUSDT | $1,359.25 | +3.44% | +4.96% | -12.46% | -1.40% | -4.92% | -0.0015% / -1.60% | 3.8200 | 0.8621 |
 
 ## Alerts Fired: 0
 
@@ -21,5 +21,5 @@ _No contrarian alerts fired this cycle._
 
 ## Market Shock Context (informational, not an alert)
 
-- **[P1 - BTC] SHOCK DUMP** (score 90) — 24h price move -15.29% (|Δ| >= 5.0%)
-- **[P2 - ETH] SHOCK DUMP** (score 90) — 24h price move -16.33% (|Δ| >= 5.0%)
+- **[P1 - BTC] PANIC CAPITULATION** (score 100) — 4h price move +5.35% (|Δ| >= 4.5%); 24h price move -11.29% (|Δ| >= 5.0%); Panic capitulation: Fear & Greed 9 < 15, 24h drop -11.29%, OI contracts -3.24%
+- **[P2 - ETH] PANIC CAPITULATION** (score 100) — 4h price move +4.96% (|Δ| >= 4.5%); 24h price move -12.46% (|Δ| >= 5.0%); Panic capitulation: Fear & Greed 9 < 15, 24h drop -12.46%, OI contracts -4.92%
