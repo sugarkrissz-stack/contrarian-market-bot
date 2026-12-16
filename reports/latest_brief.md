@@ -1,4 +1,4 @@
-# Contrarian Market Brief — 2026-12-16 06:32 UTC
+# Contrarian Market Brief — 2026-12-16 06:45 UTC
 
 ## Macro Sentiment
 - Fear & Greed Index: **6** (Extreme Fear)
@@ -10,23 +10,28 @@ _Data source this run: OKX (Binance blocked from this server)_
 
 | Symbol | Mark Price | 1h Price Δ | 4h Price Δ | 24h Price Δ | 1h OI Δ | 4h OI Δ | Funding (8h / APR) | Retail L/S (Crowding) | Whale L/S |
 |--------|-----------|------------|------------|-------------|---------|---------|---------------------|-----------------------|-----------|
-| BTCUSDC | $44,396.30 | -0.79% | -0.98% | +1.62% | -0.63% | +0.34% | -0.0021% / -2.32% | 2.4100 (Longs Crowded / Squeeze Risk) | 0.9010 |
-| BTCUSDT | $44,396.00 | -0.79% | -0.98% | +1.62% | -0.63% | +0.34% | -0.0021% / -2.32% | 2.4100 (Longs Crowded / Squeeze Risk) | 0.9010 |
-| ETHUSDC | $1,393.84 | -0.82% | -0.31% | +2.75% | +0.17% | +2.27% | +0.0038% / +4.22% | 2.8000 | 0.8833 |
-| ETHUSDT | $1,393.59 | -0.82% | -0.31% | +2.75% | +0.17% | +2.27% | +0.0038% / +4.22% | 2.8000 | 0.8833 |
+| BTCUSDC | $44,458.50 | -0.64% | -0.83% | +1.77% | -0.16% | +0.81% | -0.0020% / -2.24% | 2.4200 (Longs Crowded / Squeeze Risk) | 0.8976 |
+| BTCUSDT | $44,452.50 | -0.64% | -0.83% | +1.77% | -0.16% | +0.81% | -0.0020% / -2.24% | 2.4400 (Longs Crowded / Squeeze Risk) | 0.8976 |
+| ETHUSDC | $1,393.49 | -0.84% | -0.33% | +2.73% | +0.05% | +2.14% | +0.0039% / +4.22% | 2.8500 | 0.8796 |
+| ETHUSDT | $1,393.58 | -0.84% | -0.33% | +2.73% | -0.37% | +1.72% | +0.0039% / +4.22% | 2.8500 | 0.8796 |
 
-## SEC Filings (New)
+## Alerts Fired: 2
 
-- **CRDO** Form 4: Code `S` — $128,699 (10b5-1)
-- **CRDO** Form 4: Code `S` — $95,703 (10b5-1)
-- **CRDO** Form 4: Code `S` — $961,388 (10b5-1)
-- **CRDO** Form 4: Code `S` — $614,455 (10b5-1)
-- **CRDO** Form 4: Code `S` — $566,564 (10b5-1)
-- **CRDO** Form 4: Code `S` — $72,654 (10b5-1)
-- **MSTR** Form 4: Code `M` — $17,324 (discretionary)
-- **MSTR** Form 4: Code `S` — $58,287 (discretionary)
-- **MSTR** Form 4: Code `M` — $0 (discretionary)
+### ⚡ [P1 - BTC] [CONTRARIAN] SHORT (Score: 55/100)
+- **Trigger Type:** CONTRARIAN
+- **Exact Reason:** Contrarian SHORT — 2/3 conditions met: A_basis_premium(+0.0859pt vs -0.0053% median, limit 0.0800pt), B_retail_chasing(2.4200 vs 2.0000 median, +0.42>=+0.30, Longs Crowded / Squeeze Risk)
+- **Price Moves:** 1h Δ: -0.64% | 4h Δ: -0.83% | 24h Δ: +1.77%
+- **Open Interest Δ:** 1h Δ: -0.16% | 4h Δ: -0.17%
+- **Funding Rate:** -0.0020% (-2.24% APR)
+- **Retail L/S:** 2.4200 (Longs Crowded / Squeeze Risk)
+- **Fear & Greed:** 6 (Extreme Fear)
 
-## Alerts Fired: 0
+### ⚡ [P2 - ETH] [CONTRARIAN] SHORT (Score: 50/100)
+- **Trigger Type:** CONTRARIAN
+- **Exact Reason:** Contrarian SHORT — 2/3 conditions met: A_basis_premium(+0.0967pt vs +0.0068% median, limit 0.0800pt), B_retail_whale_divergence(1.97>=0.80)
+- **Price Moves:** 1h Δ: -0.84% | 4h Δ: -0.33% | 24h Δ: +2.73%
+- **Open Interest Δ:** 1h Δ: +0.05% | 4h Δ: +1.45%
+- **Funding Rate:** +0.0039% (+4.22% APR)
+- **Retail L/S:** 2.8500 (Balanced)
+- **Fear & Greed:** 6 (Extreme Fear)
 
-_No contrarian alerts fired this cycle._
