@@ -1,18 +1,18 @@
 🇺🇸 *US MARKET OPEN BRIEF — 09:30 ET*
-📅 `2026-12-18 | Pre-Market Snapshot`
+📅 `2026-12-21 | Pre-Market Snapshot`
 
 🌐 *Macro Pre-Market:*
-  • *S&P 500 Futures (ES):* `7,304.75` (`+0.61%`)
-  • *Nasdaq-100 Futures (NQ):* `27,707.00` (`+0.14%`)
-  • *US Dollar Index (DXY):* `106.396` (`+0.33%`)
-  • *10Y Treasury Yield:* `4.985%` (`+0.28%`)
+  • *S&P 500 Futures (ES):* `7,401.75` (`+0.40%`)
+  • *Nasdaq-100 Futures (NQ):* `28,067.75` (`-0.18%`)
+  • *US Dollar Index (DXY):* `106.087` (`-0.19%`)
+  • *10Y Treasury Yield:* `5.016%` (`+0.74%`)
 
 ⚡ *Crypto Positioning:* (data: OKX (Binance blocked from this server))
-  • *Fear & Greed Index:* `10` (Extreme Fear)
-  • *BTC:* `$44,933` | APR: `+5.26%` | 4h OI Δ: `+0.85%` | Retail: `2.57` | Whale: `0.90`
-  • *ETH:* `$1,473.51` | APR: `+2.24%` | 4h OI Δ: `-1.67%` | Retail: `2.42` | Whale: `0.90`
+  • *Fear & Greed Index:* `14` (Extreme Fear)
+  • *BTC:* `$45,084` | APR: `+0.25%` | 4h OI Δ: `-0.04%` | Retail: `2.64` | Whale: `0.88`
+  • *ETH:* `$1,479.21` | APR: `+4.53%` | 4h OI Δ: `-0.66%` | Retail: `2.43` | Whale: `0.88`
 
 🎯 *Post-Open Directional Outlook:* *BULLISH REBOUND*
-  • Macro sentiment is washed out at 10/100 (Extreme Fear), setting up classic contrarian exhaustion conditions.
-  • Futures indicate resilient risk appetite: S&P Futures +0.61%, Nasdaq +0.14%, with DXY stable at 106.40.
-  • Derivatives leverage is stabilizing (-0.41% 4h OI delta), reducing downside cascade risk alongside depressed sentiment.
+  • Macro sentiment is washed out at 14/100 (Extreme Fear), setting up classic contrarian exhaustion conditions.
+  • Futures indicate resilient risk appetite: S&P Futures +0.40%, Nasdaq -0.18%, with DXY stable at 106.09.
+  • Derivatives leverage is stabilizing (-0.35% 4h OI delta), reducing downside cascade risk alongside depressed sentiment.
