@@ -1,4 +1,4 @@
-# Contrarian Market Brief — 2026-12-21 15:05 UTC
+# Contrarian Market Brief — 2026-12-21 21:47 UTC
 
 ## Macro Sentiment
 - Fear & Greed Index: **14** (Extreme Fear)
@@ -10,10 +10,10 @@ _Data source this run: OKX (Binance blocked from this server)_
 
 | Symbol | Mark Price | 1h Price Δ | 4h Price Δ | 24h Price Δ | 1h OI Δ | 4h OI Δ | Funding (8h / APR) | Retail L/S (Crowding) | Whale L/S |
 |--------|-----------|------------|------------|-------------|---------|---------|---------------------|-----------------------|-----------|
-| BTCUSDC | $45,045.10 | -0.06% | -0.25% | -2.89% | -0.55% | -1.51% | +0.0002% / +0.25% | 2.6400 (Longs Crowded / Squeeze Risk) | 0.8774 |
-| BTCUSDT | $45,042.70 | -0.06% | -0.25% | -2.89% | -0.55% | -1.51% | +0.0002% / +0.25% | 2.6300 (Longs Crowded / Squeeze Risk) | 0.8774 |
-| ETHUSDC | $1,478.21 | -0.10% | -1.27% | -3.64% | -0.35% | +0.27% | +0.0041% / +4.53% | 2.4700 | 0.8756 |
-| ETHUSDT | $1,477.57 | -0.10% | -1.27% | -3.64% | -1.21% | +0.13% | +0.0041% / +4.53% | 2.4400 | 0.8756 |
+| BTCUSDC | $44,860.00 | +0.38% | +0.01% | -3.29% | -0.45% | -1.80% | +0.0021% / +2.28% | 2.8100 (Longs Crowded / Squeeze Risk) | 0.8751 |
+| BTCUSDT | $44,858.70 | +0.38% | +0.01% | -3.29% | -0.51% | -1.85% | +0.0021% / +2.28% | 2.8100 (Longs Crowded / Squeeze Risk) | 0.8752 |
+| ETHUSDC | $1,474.44 | +0.29% | -0.28% | -4.01% | +1.09% | -2.13% | -0.0003% / -0.29% | 2.5700 (Longs Crowded / Squeeze Risk) | 0.8763 |
+| ETHUSDT | $1,474.50 | +0.30% | -0.28% | -4.00% | +1.09% | -2.13% | -0.0003% / -0.29% | 2.5700 (Longs Crowded / Squeeze Risk) | 0.8763 |
 
 ## Alerts Fired: 0
 
